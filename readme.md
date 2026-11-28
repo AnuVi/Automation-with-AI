@@ -1,5 +1,13 @@
 A quick overview of workflows built with AI.
 
+# Table of Contents
+
+- [Save Links](#savelinks)
+  - [Process](#process)
+  - [To Do](#to-do)
+  - [Tools](#tools)
+- [Instagram Carousel](#instagram-carousel)
+
 # saveLinks
 Saving links under the relevant headings in one Google Docs document. Adding new headings or subheadings is also possible. 
 
