@@ -11,7 +11,6 @@ Saving links under the relevant headings in one Google Docs document. Adding new
   <br>
 - Choose the correct headline from the dropdown.<br>
   <img width="487" height="300" alt="image" src="https://github.com/user-attachments/assets/7aa26f40-1c79-4269-b79a-0d4c99b9c814" />
-  
 - If not on the list, **create the new one**. <br><br>
   <img width="492" height="311" alt="image" src="https://github.com/user-attachments/assets/5b04068f-2f08-444f-9dfd-2840d8620bd0" /><br><br>
   <img width="503" height="255" alt="image" src="https://github.com/user-attachments/assets/ed221d8b-db4b-41e0-b662-14923ddd5534" /><br><br>
