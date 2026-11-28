@@ -15,15 +15,13 @@ Saving links under the relevant headings in one Google Docs document. Adding new
   
   <img width="492" height="311" alt="image" src="https://github.com/user-attachments/assets/5b04068f-2f08-444f-9dfd-2840d8620bd0" />
   <img width="503" height="255" alt="image" src="https://github.com/user-attachments/assets/ed221d8b-db4b-41e0-b662-14923ddd5534" />
-- Click Save. The url is saved under choosed/new headline
+- Click Save. The url is saved under selected/new headline.
 <img width="479" height="292" alt="image" src="https://github.com/user-attachments/assets/743eecc9-8170-42d9-82a7-8022ddf7eb25" />
 
-
-
-## TO DO
+## To Do
 Check if the link already exists.
 
-##Tools
+## Tools
 - Google Apps Script
 - Bookmarklet (javaScript)
 - Google Docs
