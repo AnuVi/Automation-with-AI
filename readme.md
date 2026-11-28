@@ -38,7 +38,7 @@ Check if the link already exists.
 - ChatGPT (Free Version)
 
 # Instagram carousel
-Give book's name, author, publisher's book url, covers' pic path in your computer, #text on slides and it generates folder with slides to manually upload to Instagram. <br>
+Give book's name, author, publisher's book url, cover's pic path in your computer, #text on slides and it generates folder with slides to manually upload to Instagram. <br>
 ## Process
 - Starting point<br>
 <img width="580" height="401" alt="image" src="https://github.com/user-attachments/assets/680eacbb-27a0-4ed4-ad36-cbf7ae4e153d" />
