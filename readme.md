@@ -2,17 +2,18 @@ A quick overview of workflows built with AI.
 
 # saveLinks
 Saving links under the relevant headings in one Google Docs document. Adding new headings or subheadings is also possible. 
+
 ## Process
-- Go to the url you want to save.
-- Click on _saveLinks_
+- Go to the url you want to save and click on _saveLinks_
   <img width="470" height="335" alt="image" src="https://github.com/user-attachments/assets/95b4ed14-800c-42aa-9bb3-c77def4dcea7" />
   <br>
-- **Choose from the dropdown the correct headline**
+- Choose the correct headline from the dropdown.<br>
   <img width="487" height="300" alt="image" src="https://github.com/user-attachments/assets/7aa26f40-1c79-4269-b79a-0d4c99b9c814" />
-- If not on the list, **create the new one**
-  <img width="492" height="311" alt="image" src="https://github.com/user-attachments/assets/5b04068f-2f08-444f-9dfd-2840d8620bd0" />
-  <img width="503" height="255" alt="image" src="https://github.com/user-attachments/assets/ed221d8b-db4b-41e0-b662-14923ddd5534" />
-- ** Click Save**. The url is saved under choosed/new headline
+  <br><br>
+- If not on the list, **create the new one** <br><br>
+  <img width="492" height="311" alt="image" src="https://github.com/user-attachments/assets/5b04068f-2f08-444f-9dfd-2840d8620bd0" /><br><br>
+  <img width="503" height="255" alt="image" src="https://github.com/user-attachments/assets/ed221d8b-db4b-41e0-b662-14923ddd5534" /><br><br>
+- Click Save. The url is saved under choosed/new headline
 <img width="479" height="292" alt="image" src="https://github.com/user-attachments/assets/743eecc9-8170-42d9-82a7-8022ddf7eb25" />
 
 
