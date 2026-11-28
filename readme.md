@@ -4,8 +4,10 @@ A quick overview of workflows built with AI.
 Saving links under the relevant headings in one Google Docs document. Adding new headings or subheadings is also possible. 
 
 ## Process
-- Go to the url you want to save and click on _saveLinks_
+- Go to the url you want to save and click on _saveLinks_. <br>
+
   <img width="470" height="335" alt="image" src="https://github.com/user-attachments/assets/95b4ed14-800c-42aa-9bb3-c77def4dcea7" />
+  
   <br>
 - Choose the correct headline from the dropdown.<br>
   <img width="487" height="300" alt="image" src="https://github.com/user-attachments/assets/7aa26f40-1c79-4269-b79a-0d4c99b9c814" />
