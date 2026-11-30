@@ -50,7 +50,7 @@ Give book's name, author, publisher's book url, cover's pic path in your compute
 - And then the folder with slides needed to upload to Instagram.<br>
 <img width="594" height="290" alt="image" src="https://github.com/user-attachments/assets/b983be4a-1f61-4074-b948-85c5876938da" /> <br>
 
-<img width="334" height="446" alt="image" src="https://github.com/user-attachments/assets/63408d36-d347-41b6-a272-4e12c11e5cde" />
+<img width="334" height="446" alt="image" src="https://github.com/user-attachments/assets/63408d36-d347-41b6-a272-4e12c11e5cde" />  <br>
 ## Tools
 - Cursor
 - Auomatisation with its skills.
